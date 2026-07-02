@@ -1,0 +1,14 @@
+{
+  "model_id": "openai/whisper-small",
+  "dataset_id": "openslr/librispeech_asr",
+  "dataset_config": "clean",
+  "dataset_split": "test",
+  "num_samples": 30,
+  "wer": 0.1639,
+  "cer": 0.0365,
+  "avg_latency_seconds": 2.9768,
+  "min_latency_seconds": 2.3205,
+  "max_latency_seconds": 4.1564,
+  "stdev_latency_seconds": 0.4531,
+  "total_inference_time_seconds": 89.3039
+}
